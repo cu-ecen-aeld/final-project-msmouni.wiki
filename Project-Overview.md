@@ -20,7 +20,7 @@ A personal **Raspberry Pi 4 Model B** will be used for this project.
 - [Google Charts API](https://developers.google.com/chart/): Free and widely used with excellent documentation, this API will be used for visualizing data on a webpage.
 
 ## Previously Discussed Content
-The [Buildroot base setup]() will be used to initiate the base build system. Content developed during previous assignments, such as [aesdsocket](https://github.com/cu-ecen-aeld/assignments-3-and-later-msmouni/tree/main/server) and [aesd-char-dev](https://github.com/cu-ecen-aeld/assignment-9-msmouni/tree/main/base_external/package/aesd-char-dev), will serve as a foundation for testing the image on hardware and as a reference for developing new modules and drivers.
+The [Buildroot base setup](https://github.com/cu-ecen-aeld/buildroot-assignments-base/) will be used to initiate the base build system. Content developed during previous assignments, such as [aesdsocket](https://github.com/cu-ecen-aeld/assignments-3-and-later-msmouni/tree/main/server) and [aesd-char-dev](https://github.com/cu-ecen-aeld/assignment-9-msmouni/tree/main/base_external/package/aesd-char-dev), will serve as a foundation for testing the image on hardware and as a reference for developing new modules and drivers.
 
 ## New Content
 New device drivers will be developed to communicate with hardware sensors using I2C or SPI protocols, creating an abstraction layer for user-space applications.
