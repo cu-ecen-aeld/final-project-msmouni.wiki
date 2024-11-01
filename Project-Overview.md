@@ -30,7 +30,8 @@ Not applicable.
 
 ## Source Code Organization
 - [Buildroot repository](https://github.com/msmouni/ecen-5713-final-project-buildroot)
-- [Application repository](https://github.com/msmouni/ecen-5713-final-project-application)
+- [Drivers repository](https://github.com/msmouni/ecen-5713-final-project-drivers)
+- [Server Application](https://github.com/msmouni/ecen-5713-final-project-server-app)
 
 ## Schedule Page
 [Project schedule](https://github.com/users/msmouni/projects/4)
