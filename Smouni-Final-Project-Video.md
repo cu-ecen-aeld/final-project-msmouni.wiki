@@ -1,6 +1,6 @@
 # Overview
 
-This page provides an overview of **Marwan SMOUNI**’s contribution to the **AESD Final Project — Environmental Monitoring System using Raspberry Pi 4 and Buildroot**.
+This page provides an overview of **msmouni**’s contribution to the **AESD Final Project — Environmental Monitoring System using Raspberry Pi 4 and Buildroot**.
 
 The project implements a complete embedded system for environmental data acquisition and visualization.
 It includes:
